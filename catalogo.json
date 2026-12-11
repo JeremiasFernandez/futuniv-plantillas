@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "unichamp",
+      "title": "UniChamp Universe",
+      "description": "Cuarenta clubes inventados, de los Electro Gatitos al Banco Central, pelean la UniChamp League, sobreviven en la B Universal y buscan la corona en el Campeón de Campeones, la SuperCopa y la Copa Todos.",
+      "author": "Futuniv",
+      "file": "unichamp.json",
+      "image": "portadas/unichamp.webp",
+      "teams": 40,
+      "competitions": 6,
+      "bytes": 1092390,
+      "version": "b42d40e8ead8",
+      "publishedAt": "2026-12-08T23:00:00.000Z",
+      "updatedAt": "2026-12-08T23:00:00.000Z"
+    },
+    {
+      "id": "horoscopo",
+      "title": "Horóscopo",
+      "description": "Doce signos se disputan la Liga Zodiacal y la Copa Horóscopo. Bob Marleche dirige, Adelfa juega de delantera y Maicol Yacson defiende.",
+      "author": "Futuniv",
+      "file": "horoscopo.json",
+      "image": "portadas/horoscopo.webp",
+      "teams": 12,
+      "competitions": 2,
+      "bytes": 267325,
+      "version": "4cef43da952b",
+      "publishedAt": "2026-11-29T22:00:00.000Z",
+      "updatedAt": "2026-12-11T02:28:20.804Z"
+    }
+  ]
+}
