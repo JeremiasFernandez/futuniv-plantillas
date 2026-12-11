@@ -8,8 +8,15 @@
       "author": "Futuniv",
       "file": "unichamp.json",
       "image": "portadas/unichamp.webp",
+      "tags": [
+        "fantasía",
+        "clubes inventados"
+      ],
       "teams": 40,
       "competitions": 6,
+      "players": 489,
+      "coaches": 44,
+      "details": "fichas/unichamp.json",
       "bytes": 1092390,
       "version": "b42d40e8ead8",
       "publishedAt": "2026-12-08T23:00:00.000Z",
@@ -22,12 +29,21 @@
       "author": "Futuniv",
       "file": "horoscopo.json",
       "image": "portadas/horoscopo.webp",
+      "tags": [
+        "humor",
+        "parodia",
+        "famosos",
+        "zodíaco"
+      ],
       "teams": 12,
       "competitions": 2,
+      "players": 108,
+      "coaches": 11,
+      "details": "fichas/horoscopo.json",
       "bytes": 267325,
       "version": "4cef43da952b",
       "publishedAt": "2026-11-29T22:00:00.000Z",
-      "updatedAt": "2026-12-11T02:28:20.804Z"
+      "updatedAt": "2026-11-29T22:00:00.000Z"
     }
   ]
 }
